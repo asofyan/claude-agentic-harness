@@ -2,8 +2,26 @@
   "name": "agentic-harness",
   "version": "1.0.0",
   "description": "Fryxell-style harness backbone for Claude Code: plan/DAG/budget/verification MCP tools plus 8 phase-aligned subagents (explore/plan/worker/critic/promoter). Port of pi-agentic-harness.",
-  "author": { "name": "Ahmad Sofyan", "email": "asofyan@gmail.com" },
+  "author": {
+    "name": "Ahmad Sofyan",
+    "email": "asofyan@gmail.com"
+  },
   "repository": "https://github.com/asofyan/pi-agentic-harness",
   "license": "MIT",
-  "keywords": ["harness", "orchestration", "subagents", "planner", "critic", "fryxell"]
+  "keywords": [
+    "harness",
+    "orchestration",
+    "subagents",
+    "planner",
+    "critic",
+    "fryxell"
+  ],
+  "mcpServers": {
+    "harness": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server/harness-mcp.mjs"
+      ]
+    }
+  }
 }
