@@ -1,0 +1,11 @@
+{
+  "name": "agentic-harness-local",
+  "owner": { "name": "Ahmad Sofyan" },
+  "plugins": [
+    {
+      "name": "agentic-harness",
+      "source": "./",
+      "description": "Plan → execute → verify → communicate harness: MCP plan tools + 8 phase subagents."
+    }
+  ]
+}
