@@ -19,12 +19,21 @@ saat giliran berakhir — padanan `pi.sendMessage({ triggerTurn: true })`.
 ## Pasang
 
 ```bash
+# dari GitHub (publik)
+claude plugin marketplace add asofyan/claude-agentic-harness
+claude plugin install agentic-harness@agentic-harness-local
+
+# atau dari folder lokal (untuk mengembangkan plugin ini)
 claude plugin marketplace add ~/web/claude-agentic-harness
 claude plugin install agentic-harness@agentic-harness-local
+
 # lalu restart Claude Code (atau /reload-plugins)
 ```
 
 Cek: `/agents` menampilkan 8 agent `agentic-harness:*`, `/mcp` menampilkan server `harness`.
+
+Butuh `node` >= 18 di PATH (MCP server & runner tanpa dependensi), dan `claude` di PATH
+untuk job latar (override: `HARNESS_CLAUDE_BIN`).
 
 ## Pakai
 
