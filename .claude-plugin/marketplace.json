@@ -1,11 +1,15 @@
 {
   "name": "agentic-harness-local",
-  "owner": { "name": "Ahmad Sofyan" },
+  "owner": {
+    "name": "Ahmad Sofyan",
+    "email": "asofyan@gmail.com"
+  },
   "plugins": [
     {
       "name": "agentic-harness",
       "source": "./",
-      "description": "Plan → execute → verify → communicate harness: MCP plan tools + 8 phase subagents."
+      "description": "Plan → execute → verify → communicate harness: MCP plan tools, detached background jobs, dan 8 subagent fase."
     }
-  ]
+  ],
+  "description": "Harness backbone untuk Claude Code: plan/DAG/budget, job latar (detached), dan 8 subagent fase Fryxell."
 }
